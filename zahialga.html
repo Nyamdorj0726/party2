@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Захиалга өгөх | Khuvsgul Travel</title>
+    <link rel="stylesheet" href="myStyle.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="images/logo.png" alt="logo">
+            <h2>KHUVSGUL TRAVEL</h2>
+            <ul>
+                <li><a href="index.html">НҮҮР</a></li>
+                <li><a href="marshrut.html">АЯЛАЛЫН МАРШРУТ</a></li>
+                <li><a href="uilchilgee.html">НЭМЭЛТ ҮЙЛЧИЛГЭЭ</a></li>
+                <li><a href="bidnii-tukhai.html">БИДНИЙ ТУХАЙ</a></li>
+            </ul>
+            <button>Холбоо барих</button>
+        </header>
+        <section>
+            <aside>
+                <h2>Сурталчилгааны бичлэг</h2>
+                <video src="videos/khuvsgul.mp4" poster="images/hero.jpg" controls></video>
+                <p>Хөвсгөл нуурын байгалийн үзэсгэлэн</p>
+            </aside>
+            <article>
+                <h1>ЗАХИАЛГА ӨГӨХ</h1>
+                <p>Та аялалын хүсэлт, мэдээллээ илгээнэ үү. Манай менежер тантай шуурхай холбогдох болно.</p>
+                <form action="#" method="post">
+                    <h3>АЯЛАЛЫН ЗАХИАЛГЫН ХҮСЭЛТ</h3>
+                    <label for="name">Таны нэр</label>
+                    <input type="text" id="name" name="name" placeholder="Нэрээ оруулна уу" required>
+
+                    <label for="phone">Утасны дугаар</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+976 9911-XXXX" required>
+
+                    <label for="email">Цахим хаяг</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
+
+                    <label for="tour">Аялалын маршрут сонгох</label>
+                    <select id="tour" name="tour">
+                        <option>Хөвсгөл нуурын сувдан аялал (4 өдөр)</option>
+                        <option>Тайгын хүүхдүүд &amp; цаатан суурингийн аялал (5 өдөр)</option>
+                        <option>Арга билгийн аялал (3 өдөр)</option>
+                    </select>
+
+                    <label for="date">Аялах огноо</label>
+                    <input type="date" id="date" name="date">
+
+                    <label for="people">Аялагчдын тоо</label>
+                    <select id="people" name="people">
+                        <option>1 хүн</option>
+                        <option selected>2 хүн</option>
+                        <option>3 хүн</option>
+                        <option>4 хүн</option>
+                        <option>5+ хүн</option>
+                    </select>
+
+                    <label for="note">Нэмэлт хүсэлт / Тайлбар</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Та аялалын талаарх нэмэлт хүсэлт, асуултаа энд бичнэ үү..."></textarea>
+
+                    <button type="submit">ИЛГЭЭХ</button>
+                    <p>Бид таны хүсэлтийг 1 цагийн дотор шийдвэрлэнэ.</p>
+                </form>
+            </article>
+        </section>
+        <div class="side">
+            <a href="https://www.facebook.com/" class="facebook"><img src="images/facebook.png" alt="facebook"></a>
+            <a href="zahialga.html" class="order">Захиалга өгөх</a>
+        </div>
+        <footer>
+            <div class="contact">
+                <h3>Холбоо барих мэдээлэл</h3>
+                <p>Утас: +976 9911-XXXX</p>
+                <p>И-мэйл: info@khuvsgultravel.mn</p>
+                <p>Хаяг: Хөвсгөл аймаг, Мөрөн хот</p>
+            </div>
+            <div class="gps">
+                <h3>Одоогийн байгаа газраас Хөвсгөл аймаг хүртэлх зам заадаг GPS</h3>
+                <iframe src="https://www.google.com/maps?q=Khuvsgul+Lake&amp;output=embed" title="GPS газрын зураг"></iframe>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Khuvsgul+Lake">Чиглэл харах</a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

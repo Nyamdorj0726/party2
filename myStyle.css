@@ -1,0 +1,204 @@
+:root {
+    --main-color: #e2e8eb;
+    --text-color: #121330;
+    --button-color: #9c1b4a;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Үндсэн тохиргоо */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--main-color);
+    padding: 20px;
+    display: block;
+    justify-content: center;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* header хэсэг */
+
+header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: start;
+    gap: 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+#logo {
+    width: 80px;
+    height: 60px;
+    margin: 30px 0px 30px 30px;
+
+}
+
+.ug {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    font-size: 10px;
+    width: 100px;
+}
+
+#nav_ul {
+
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    list-style-type: none;
+    font-size: 18px;
+    color: rgb(10, 3, 54);
+}
+
+#contact_button {
+    background-color: #181c72;
+    color: #ffffff;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 14px;
+    height: 40px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+header ul li a:hover,
+header ul li a.active {
+    color: var(--text-color);
+    padding: 5px 10px;
+    border-bottom: 2px solid var(--text-color);
+}
+
+/* Үндсэн гол хэсэг буюу section доторх мэдээлэл */
+
+section {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    height: 600px;
+    padding: 5px 8px;
+
+}
+
+aside {
+
+    flex: 0 0 300px;
+    background-color: #094952;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 12px;
+    border-radius: 15px;
+    color: #ffffff;
+}
+
+aside h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    opacity: 80%;
+}
+
+aside video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    flex: 1;
+    min-height: 220px;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+aside p {
+    font-size: 14px;
+    opacity: 80%;
+}
+
+article {
+    background-color: #094952;
+    background-image: url('images/hero.jpg');
+    padding-top: 100px;
+    padding-left: 50px;
+    flex: 1;
+    border-radius: 15px;
+    color: #ffffff;
+    opacity: 90%;
+    box-shadow: inset 200px 0px rgba(22, 17, 52, 0.59);
+    gap: 40px;
+    z-index: 0;
+}
+
+article h1 {
+    font-size: 40px;
+}
+
+article p {
+    font-size: 25px;
+}
+
+.nav button {
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background: var(--text-color);
+}
+
+.nav {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    bottom: 6px;
+    flex-direction: row-reverse;
+    position: absolute;
+    left: 55%;
+
+}
+
+.bichwer {
+    font-size: 18px;
+}
+
+.sec1 {
+
+    background-color: #094952;
+    border-radius: 15px;
+    padding: 5px 10px;
+    opacity: 70%;
+}
